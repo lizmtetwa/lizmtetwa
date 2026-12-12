@@ -56,9 +56,7 @@ Dashboard preview
 👉 https://ehcp-performance-analysis-lrmr8n3ecwjmbsp3vntfrm.streamlit.app/
 
 💷 Project 2: UK Consumer Credit Analysis
-Financial Dashboard Preview
-UK Consumer Credit Dashboard showing borrowing, inflation and Bank Rate trends
-
+Add Consumer Credit dashboard preview to profile
 
 👉 https://github.com/lizmtetwa/uk-consumer-credit-analysis
 
