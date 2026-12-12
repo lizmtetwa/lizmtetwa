@@ -1,17 +1,22 @@
 # Hi, I'm Liz Chambwinja 👋
 
 Welcome to my GitHub profile.
-A short introduction highlighting:
+Welcome to my professional portfolio!
 
-Over five years of Business Analyst experience.
-Experience across financial services, insurance and retail.
-Business Analysis and Data Analysis Skills Bootcamp training.
-Practical data analytics projects.
+I'm a Business Analyst with over five years of experience across financial services, insurance and retail, complemented by Business Analysis and Data Analysis Skills Bootcamp training.
+
+My experience includes requirements gathering, stakeholder engagement, process improvement, system implementation and user acceptance testing.
+
+I am developing my data analytics capabilities through practical projects using Python, SQL, Excel, Power BI and data visualisation.
 
 ## About me
-A concise professional summary connecting your Business Analyst background with your growing data analytics capabilities.
+💙 About Me
+💼 Business Analyst with experience at Halifax, Admiral Insurance and Selfridges.
+📊 Interested in data-driven decision-making and business intelligence.
+🛠️ Experience and training in Python, SQL, Excel, Power BI and Tableau.
+🎯 Focused on connecting business requirements with meaningful analytical insights.
 
-Technical Skills
+🛠️ SkillsTechnical Skills
 
 Organised into two sections:
 
@@ -32,9 +37,11 @@ Power BI
 Tableau
 Streamlit
 
-Featured Projects ⭐
+📊 Featured Projects
 
-Hampshire EHCP Performance Analysis
+🏫 Hampshire EHCP Performance Analysis
+👉 https://ehcp-performance-analysis-lrmr8n3ecwjmbsp3vntfrm.streamlit.app/
+
 
 A short description with:
 
