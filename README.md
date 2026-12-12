@@ -41,17 +41,21 @@ Streamlit
 
 🏫 Hampshire EHCP Performance Analysis
 
-Plans Issued Within 20 Weeks
-EHCP plans issued within 20 weeks
-👉 https://ehcp-performance-analysis-lrmr8n3ecwjmbsp3vntfrm.streamlit.app/
-Annual Assessment Request Counts
-Annual EHCP assessment requests in Hampshire and England
+### 🏫 Hampshire EHCP Performance Analysis
+
+Analysis of EHCP assessment demand and timeliness in Hampshire compared with England, using official Department for Education data.
+
+#### Plans Issued Within 20 Weeks
+
+![EHCP plans issued within 20 weeks](images/Screenshot_12-12-2026_164050_ehcp-performance-analysis-lrmr8n3ecwjmbsp3vntfrm.streamlit.app.jpeg)
+
+#### Annual Assessment Request Counts
+
+![Annual EHCP assessment requests in Hampshire and England](images/Screenshot_12-12-2026_164153_ehcp-performance-analysis-lrmr8n3ecwjmbsp3vntfrm.streamlit.app.jpeg)
+
+[Open Live EHCP Dashboard](https://ehcp-performance-analysis-lrmr8n3ecwjmbsp3vntfrm.
 
 
-
-GitHub repository link
-Live dashboard link
-Dashboard preview
 👉 https://ehcp-performance-analysis-lrmr8n3ecwjmbsp3vntfrm.streamlit.app/
 
 💷 Project 2: UK Consumer Credit Analysis
