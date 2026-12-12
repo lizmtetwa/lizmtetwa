@@ -48,7 +48,6 @@ Annual Assessment Request Counts
 Annual EHCP assessment requests in Hampshire and England
 
 
-A short description with:
 
 GitHub repository link
 Live dashboard link
@@ -56,18 +55,18 @@ Dashboard preview
 👉 https://ehcp-performance-analysis-lrmr8n3ecwjmbsp3vntfrm.streamlit.app/
 
 💷 Project 2: UK Consumer Credit Analysis
-Add Consumer Credit dashboard preview to profile
+![UK Consumer Credit Dashboard](https://raw.githubusercontent.com/lizmtetwa/uk-consumer-credit-analysis/main/assets/consumer-credit-dashboard.png)
 
 👉 https://github.com/lizmtetwa/uk-consumer-credit-analysis
 
 👉 Open your live financial dashboard
 UK Consumer Credit Analysis
 
-A short description with:
+
 
 GitHub repository link
-Live dashboard link
-Dashboard preview
+
+
 
 
 5. Professional Links
